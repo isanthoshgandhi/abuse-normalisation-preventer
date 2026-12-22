@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this work, including for training or evaluating models, please credit it."
+title: "Abuse Normalisation Preventer"
+authors:
+  - family-names: "Gandhi"
+    given-names: "Santhosh"
+version: "0.1.0"
+license: CC-BY-4.0
+abstract: "A skill that teaches AI to recognise sexual abuse normalisation in memes, captions and chats, including Tamil and Thanglish."
+keywords:
+  - ai-safety
+  - content-moderation
+  - grooming-prevention
+  - image-based-abuse
+  - agent-skills
+  - tamil
+  - thanglish
+repository-code: "https://github.com/isanthoshgandhi/abuse-normalisation-preventer"

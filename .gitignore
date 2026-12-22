@@ -1,0 +1,21 @@
+# Text only: rules and context. No images, video or audio in this repo.
+*.[pP][nN][gG]
+*.[jJ][pP][gG]
+*.[jJ][pP][eE][gG]
+*.[gG][iI][fF]
+*.[wW][eE][bB][pP]
+*.[bB][mM][pP]
+*.[hH][eE][iI][cC]
+*.[aA][vV][iI][fF]
+*.[sS][vV][gG]
+*.[pP][dD][fF]
+*.[mM][pP]4
+*.[mM][oO][vV]
+*.[wW][eE][bB][mM]
+*.[mM][kK][vV]
+*.[mM][pP]3
+*.[zZ][iI][pP]
+
+# Samples stay out of the repo
+data/
+test-cases.md

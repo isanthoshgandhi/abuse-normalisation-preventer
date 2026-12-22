@@ -1,0 +1,12 @@
+{
+  "name": "abuse-normalisation-preventer",
+  "owner": { "name": "Santhosh Gandhi" },
+  "metadata": { "description": "Teaches AI to recognise sexual abuse normalisation." },
+  "plugins": [
+    {
+      "name": "abuse-normalisation-preventer",
+      "source": "./",
+      "description": "Teaches AI to recognise sexual abuse normalisation and grooming, including Tamil and Thanglish."
+    }
+  ]
+}

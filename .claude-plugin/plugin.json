@@ -1,0 +1,7 @@
+{
+  "name": "abuse-normalisation-preventer",
+  "version": "0.1.0",
+  "description": "Teaches AI to recognise sexual abuse normalisation and grooming in memes, captions and chats, including Tamil and Thanglish.",
+  "author": { "name": "Santhosh Gandhi" },
+  "keywords": ["agent-skills", "ai-safety", "content-moderation", "grooming-prevention", "tamil", "thanglish"]
+}

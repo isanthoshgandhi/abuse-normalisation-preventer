@@ -1,0 +1,7 @@
+# Abuse normalisation preventer
+
+> A free skill (plain Markdown) that teaches any AI to recognise content making sexual abuse look funny, ordinary, wanted or deserved, including Tamil and Thanglish. CC BY 4.0, by Santhosh Gandhi. Draft, not independently validated.
+
+- [The skill](skills/abuse-normalisation-preventer/SKILL.md)
+- [Nuance catalogue](skills/abuse-normalisation-preventer/references/nuances.md)
+- [For AI agents](AGENTS.md)
