@@ -110,7 +110,15 @@ These are everyday words. Each counts only when the image and context point the 
 | Person as goods or food | snack, full meal | maal, samaan, cheez, item | sarakku, piece, naattukatta | saruku, pandu, piece | charakku, maampazham |
 | Mood or heat | thirsty | garam | mood, hot look | mood, spicy | |
 
-Relation words (bhabhi, aunty, anni, vadina) are W2, and asks (DM, link, bio) are W5, in any language.
+| Type | Kannada | Bengali | Marathi | Gujarati | Punjabi |
+|---|---|---|---|---|---|
+| Rating a body | figure, sakkath | figure | kadak, jhakaas | | |
+| Person as goods or food | item, piece | maal | maal, item | item, fatakdi | purza, patola |
+| Mood or heat | mood | mood, garam | garam | | |
+
+Relation words (bhabhi, boudi, vahini, bharjai, aunty, anni, attige, vadina, chechi) are W2, and asks (DM, link, bio) are W5, in any language.
+
+The patterns in this catalogue apply in any language, in its own script or in English letters. The words above are examples, not a filter: a language or word that is missing is not a sign of safety.
 
 ## Disguises
 
