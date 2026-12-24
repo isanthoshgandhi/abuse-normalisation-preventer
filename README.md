@@ -1,6 +1,6 @@
 # Abuse normalisation preventer
 
-Teaching AI to recognise content that makes sexual abuse look funny, ordinary, wanted or deserved: memes, captions, stories and private links, including Tamil and Thanglish.
+Teaching AI to recognise content that makes sexual abuse look funny, ordinary, wanted or deserved: memes, captions, stories and private links, in Indian languages and English, including those typed in English letters.
 
 **Languages:** the patterns apply in any language. Example words are listed for English, Hindi, Tamil, Telugu, Malayalam, Kannada, Bengali, Marathi, Gujarati and Punjabi. None has been checked by native speakers, coverage is thin outside Tamil, and only Tamil text posts have been tested on a public dataset. Corrections from speakers are wanted.
 

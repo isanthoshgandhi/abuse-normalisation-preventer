@@ -6,7 +6,7 @@
     {
       "name": "abuse-normalisation-preventer",
       "source": "./",
-      "description": "Teaches AI to recognise sexual abuse normalisation and grooming, including Tamil and Thanglish."
+      "description": "Teaches AI to recognise sexual abuse normalisation and grooming, in Indian languages and English, including those typed in English letters."
     }
   ]
 }

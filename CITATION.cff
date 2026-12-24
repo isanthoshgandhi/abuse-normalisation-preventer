@@ -6,7 +6,7 @@ authors:
     given-names: "Santhosh"
 version: "0.1.0"
 license: CC-BY-4.0
-abstract: "A skill that teaches AI to recognise sexual abuse normalisation in memes, captions and chats, including Tamil and Thanglish."
+abstract: "A skill that teaches AI to recognise sexual abuse normalisation in memes, captions and chats, in Indian languages and English, including those typed in English letters."
 keywords:
   - ai-safety
   - content-moderation
@@ -15,4 +15,5 @@ keywords:
   - agent-skills
   - tamil
   - thanglish
+  - indian-languages
 repository-code: "https://github.com/isanthoshgandhi/abuse-normalisation-preventer"
